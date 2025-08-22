@@ -1,0 +1,46 @@
+@font-face {
+    font-family: awesome;
+    src: url(fa-solid-900.ttf);
+    font-weight: bold;
+}
+.hellTab{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.hellTabTabs{
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+.hellTabTabActive,
+.hellTabTabInActive{
+    float: left;
+    height: 40px;
+    width: 100px;
+    user-select: none;
+    position: relative;
+}
+.hellTabTabInActive{
+    cursor: pointer;
+}
+.hellTabElements{
+    width: 100%;
+    position: relative;
+    height: calc( 100% - 40px);
+}
+.hellTabElementInActive{
+    display: none;
+}
+.hellTabElementActive{
+}
+.hellTabTabActive{
+}
+.hellTabTabInActive{
+
+}
+.testTabElement{
+    width: 100%;
+    height: 100%;
+    font-size: 12em;
+}
