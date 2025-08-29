@@ -1,59 +1,16 @@
 @font-face {
-    font-family: awesome;
+    font-family: solidfont;
     src: url(fa-solid-900.ttf);
     font-weight: bold;
 }
-.hellTab{
-    width: 100%;
-    height: 100%;
-    position: relative;
+body{
+   border:0;
+   font-family: solidfont;
+   margin:0;
+   top:0;
+   left:0;
+   width:100%;
+   height:100%;
+   position:absolute;
 }
-.hellTabTabs{
-    width: 100%;
-    height: 40px;
-    position: relative;
-    border-bottom: 1px solid #888;
-}
-.hellTabTabActive,
-.hellTabTabInActive{
-    text-align: center;
-    float: left;
-    width: 100px;
-    user-select: none;
-    position: relative;
-    border-left: 4px solid #0000;
-    margin-left: 4px;
-}
-.hellTabTabActive{
-    height: 39px;
-    background: #eee;
-    border-bottom: 3px solid #00f;
-}
-.hellTabTabInActive{
-    height: 40px;
-    cursor: pointer;
-    background: #ccc;
-}
-.hellTabTabInActive:hover{
-    background:#ddd;
-}
-.hellTabElements{
-    width: 100%;
-    position: relative;
-    height: calc( 100% - 40px);
-}
-.hellTabElementInActive{
-    display: none;
-}
-.hellTabElementActive{
-}
-.hellTabTabActive{
-}
-.hellTabTabInActive{
 
-}
-.testTabElement{
-    width: 100%;
-    height: 100%;
-    font-size: 12em;
-}
